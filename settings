@@ -1,0 +1,9 @@
+set nu " номера строк
+set tabstop=4
+set softtabstop=4
+set shiftwidth=4
+set hlsearch "подсвечивать результаты поиска
+set expandtab " превращать табы в пробелы
+set autoindent
+
+hi Search cterm=NONE ctermfg=black ctermbg=yellocolorscheme slate
